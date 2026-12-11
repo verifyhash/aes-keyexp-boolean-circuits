@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these AES KeyExpansion Boolean circuits, please cite this release."
+title: "AES-128, AES-192 & AES-256 KeyExpansion Boolean Circuits (0 NOT Gates): GD 111/89/144, 1,120/896/1,456 ANDs, and 5,400/4,768/7,020 Gates"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/aes-keyexp-boolean-circuits"

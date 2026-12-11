@@ -1,0 +1,24 @@
+{
+  "title": "AES-128, AES-192 & AES-256 KeyExpansion Boolean Circuits (0 NOT Gates): GD 111/89/144, 1,120/896/1,456 ANDs, and 5,400/4,768/7,020 Gates",
+  "upload_type": "software",
+  "description": "<p>Thirty-three verified straight-line Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates) implementing FIPS PUB 197 AES-128, AES-192, and AES-256 KeyExpansion, compiled from NIST usnistgov/Circuits S-boxes using three algebraic techniques: (1) a symbolically proved Telescoping Nk-Word Prefix Recurrence cutting serial key-schedule depth overhead from +40/+46/+52 down to +10/+8/+13, (2) Dual-Rail Boundary Complement Folding eliminating all 3 input NOT gates of NIST's GD-10 S-box for rounds >= 2 at zero gate and depth overhead (reaching GD 111/89/144 vs NIST 160/142/208), and (3) Output-Slack Absorption achieving +0 key-schedule depth overhead per step (GD 130/104/169 at A<=34/S-box). Also reduces minimum ANDs to 1,120/896/1,456, minimum gates to 5,400/4,768/7,020, and AD 30/24/39 to 1,400/1,120/1,820 ANDs (GD 140/112/182). Every circuit is verified by a standalone zero-dependency verifier against FIPS 197 Appendix A KATs, 256 random keys, and a last-gate mutation control. No claim of general lower-bound optimality is made.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AES-128",
+    "AES-192",
+    "AES-256",
+    "AES KeyExpansion",
+    "FIPS 197",
+    "Boolean circuit",
+    "gate depth",
+    "AND-depth",
+    "multiplicative complexity",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}
